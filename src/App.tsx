@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { IMG, IMG_REAL, LOGO } from "./data";
 import { useLanguage, LanguageToggleHeader, LanguageToggle } from "./i18n";
 import { LOCATIONS, useBeanLocation, mapsEmbedSrc, mapsDirectionsHref } from "./locations";
@@ -330,6 +331,8 @@ export default function App() {
       {/* Floating action buttons */}
       <FloatingButtons />
 
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
